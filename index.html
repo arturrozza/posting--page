@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Criador de Post</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <aside class="left">
+    <div class="logo">Facedin</div>
+    <nav class="menu">
+      <h3>Tags populares</h3>
+      <ul>
+        <li>#javascript</li>
+        <li>#design</li>
+        <li>#inovacao</li>
+        <li>#networking</li>
+        <li>#negocios</li>
+      </ul>
+    </nav>
+  </aside>
+
+
+  <main>
+    <header class="topbar">
+      <div class="search"><input type="text" placeholder="Buscar..." /></div>
+      <div class="user">👤 Artur Rozza
+      </div>
+    </header>
+
+    <section class="create-post">
+      <h2>Criar novo post</h2>
+      <form id="postForm">
+        <input id="titulo" type="text" placeholder="Título do post" required />
+        <textarea id="conteudo" placeholder="Conteúdo do post" required></textarea>
+        <button type="submit">Postar</button>
+      </form>
+      <p id="mensagem"></p>
+    </section>
+
+    <section class="feed" id="feed">
+    </section>
+  </main>
+
+
+  <aside class="right">
+    <section>
+      <h3>Meetups</h3>
+      <div class="meetup">
+        <div class="card"><strong>HTML e CSS</strong><br><small>Fev 7 - Remoto</small></div>
+        <div class="card"><strong>Infraestrutura de Redes</strong><br><small>Fev 3 - Remoto</small></div>
+        <div class="card"><strong>Identidade de Marca</strong><br><small>Fev 5 - Presencial</small></div>
+      </div>
+    </section>
+
+    <section>
+      <h3>Podcasts</h3>
+      <div class="podcast">
+        <div class="card"><strong>Criando um negócio</strong><br><small>por Guilherme Farias</small></div>
+        <div class="card"><strong>Teorizar a prática e praticar a teoria</strong><br><small>por Alexandre Vanzuita</small></div>
+      </div>
+    </section>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
